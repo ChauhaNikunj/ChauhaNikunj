@@ -1,26 +1,40 @@
-# Hi there, I'm Nikunj Chauhan! 👋
+# Hi, I'm Nikunj Chauhan 👋
 
-## About Me
-Hi, I’m Nikunj Chauhan! 👋  
-I’m passionate about technology, particularly Artificial Intelligence, and currently diving deep into AI using Python. I’m constantly exploring new ideas and seeking opportunities to collaborate on open-source projects. I’m also keen to learn more about cloud computing and would love to connect with others in the field.
-
-- 🌱 I’m currently learning **Artificial Intelligence** using **Python**
-- 👯 I’m looking to collaborate on **open-source projects**
-- 🤔 I’m looking for help with **AI/ML, and cloud computing.**
-- 💬 Ask me about **JavaScript, Python, and web development**
-- 📫 How to reach me: [chauhanikunj05@gmail.com](mailto:chauhanikunj05@gmail.com)
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikunj-chauhan6101/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chauhanikunj05@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ChauhaNikunj&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ChauhaNikunj&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ChauhaNikunj&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="left">
+  <b>B.Tech CS (AI) Student @ Amity University</b> • Building ML/NLP Systems & Developer Tools
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ChauhaNikunj&icon=3&color=3)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 💻 Key Tech
+- **Languages & Core:** Python, JavaScript, SQL, C++
+- **AI / Data Science:** Hugging Face Transformers, Scikit-Learn, NLTK, Pandas, NumPy
+- **Frameworks & Tools:** Streamlit, Chrome Extension APIs (Manifest V3), Git
+
+---
+
+### 🚀 Featured Projects
+
+- **Sentiment Analysis (VADER vs. RoBERTa):** Benchmarked lexicon-based vs. transformer models on 500k+ Amazon reviews to analyze error patterns and model agreement[cite: 1].
+- **LexRank News Summarizer:** Graph-based extractive summarizer built with LexRank and `sumy` on a 105k+ news article dataset[cite: 1].
+- **Custos (Browser Extension):** A privacy-driven Chromium tab management extension built with Manifest V3 architecture[cite: 1].
+
+---
+
+### 🏆 Key Highlights
+- **1st Place:** AI App Development (2023) & Python Bot Development (2022)[cite: 1]
+- **Participant:** All India AI Festival (2025)[cite: 1]
+
+---
+
+### 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chauhanikunj)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:chauhanikunj05@gmail.com)
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ChauhaNikunj&theme=dark&hide_border=false&include_all_commits=true&count_private=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChauhaNikunj&theme=dark&hide_border=false&layout=compact" height="150" />
+</p>
